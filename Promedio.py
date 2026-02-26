@@ -13,7 +13,6 @@ while C_Promedio:
     else:
         C_Promedio = True
 Resultado = Promedio(Var_promedio)
-Numero_Anterior = Resultado
-print(f"Resultado: {Resultado}") 
+Numero_Anterior = Resultado + 5
+print(f"Resultado: {Resultado}") #sdflISADHPSIdvhposidv
 
-#sdflISADHPSIdvhposidv
