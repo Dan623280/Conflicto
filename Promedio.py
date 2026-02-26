@@ -14,4 +14,6 @@ while C_Promedio:
         C_Promedio = True
 Resultado = Promedio(Var_promedio)
 Numero_Anterior = Resultado
-print(f"Resultado: {Resultado}")
+print(f"Resultado: {Resultado}") 
+
+#sdflISADHPSIdvhposidv
